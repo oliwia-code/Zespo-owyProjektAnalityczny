@@ -43,9 +43,13 @@ def dodaj_nowe_zmienne(df):
 
 # Sposób użycia w głównym skrypcie:
 if __name__ == "__main__":
+    # ---PYCHARM---
     df_raw = pd.read_csv('../data/dane_oczyszczone_biegnij_warszawo.csv', dtype=str)
-    # df_raw = pd.read_csv('../data/dane_surowe_biegnij_warszawo.csv', dtype=str)
-    df_wzbogacone = dodaj_nowe_zmienne(df_raw)
     sciezka_wyjsciowa = '../data/dane_wzbogacone_biegnij_warszawo.csv'
+    # ---COLAB---
+    #df_raw = pd.read_csv('/content/data/dane_surowe_biegnij_warszawo.csv', dtype=str)
+    #sciezka_wyjsciowa = '/content/data/dane_wzbogacone_biegnij_warszawo.csv'
+
+    df_wzbogacone = dodaj_nowe_zmienne(df_raw)
     df_wzbogacone.to_csv(sciezka_wyjsciowa, index=False, encoding='utf-8')
     print(f"Zapisano plik z nowymi cechami: {sciezka_wyjsciowa}")
