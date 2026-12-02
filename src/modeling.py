@@ -62,7 +62,13 @@ ZMIENNA_DOCELOWA = 'czasnetto_sek'
 
 
 def znajdz_plik_danych(nazwa_pliku: str = 'dane_wzbogacone_biegnij_warszawo.csv') -> Path:
-    project_root = Path(__file__).resolve().parent.parent
+    if '__file__' in globals():
+        #---PYCHARM---
+        project_root = Path(__file__).resolve().parent.parent
+    else:
+        #---COLAB---
+        project_root = Path('/content')
+
     sciezka = project_root / 'data' / nazwa_pliku
     if not sciezka.exists():
         raise FileNotFoundError(
