@@ -1,0 +1,22 @@
+Data: 21.11
+Obecni:
+- Oliwia Sokołowska
+- Anna Czernik
+- Natalia Nowak
+
+Agenda/zadania: 
+1.1. Prezentacja, midterm (osoba odpowidzialna: cały zespół)
+1.2. Dodanie XAI do projektu (osoba odpowiedzialna: Oliwia)
+2. Peer review: Celem peer review jest konstruktywna informacja zwrotna – nie ocena punktowa. Piszcie konkretnie: zamiast „dobra analiza" napiszcie „wstępna analiza objęła wszystkie wymagane kroki: braki danych usunięto dla zmiennych ..., ... a dla zmiennych ..., ... zastosowano uzupełnianie metodą .... ...". (osoba odpowiedzialna: Ania)
+
+Podsumowanie realizacji zadań: 
+1. Podczas zajęć przedstawiłyśmy dotychczasowy postęp projektu. Feedback i propozycja dodania XAI
+2. Dodanie analizy ważności cech do predykcji modeli
+3. Przeprowadzenie peer review
+
+Logi: 
+- Prezentacja
+- Feedback
+- Kolejne zadanie: przeprowadzenie peer review grupy #2
+- Analiza ważności cech w predykcji (link do Docs w komentarzu w kodzie)
+- Uzupełnienie team logu
