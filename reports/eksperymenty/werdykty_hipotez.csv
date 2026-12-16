@@ -1,0 +1,5 @@
+Eksperyment,Zmiana (A -> B),Wariant A,Wariant B,CV MAE A [sek],CV MAE B [sek],Poprawa [sek],Poprawa [%],Wygrane foldy B,Test MAE A [sek],Test MAE B [sek],Werdykt
+E1,"zestaw cech: + plec, katw",GB-5km,GB-5km-demografia,89.72,89.56,0.16,0.18,3/5,94.66,94.23,ODRZUCONA
+E2,"zestaw cech: + wiek_numeryczny, czy_lokals, koszyk_startowy",GB-5km-demografia,GB-pelne,89.56,88.77,0.79,0.88,5/5,94.23,93.32,ODRZUCONA
+E3,rodzina modelu: regresja liniowa -> Gradient Boosting,LR-pelne,GB-pelne,88.29,88.77,-0.48,-0.55,2/5,94.06,93.32,ODRZUCONA
+E4,zmienna docelowa: czas netto -> odchylenie od 2 x czas na 5 km,GB-pelne,GB-pelne-cel-odchylenie,88.77,86.86,1.91,2.16,5/5,93.32,92.81,POTWIERDZONA

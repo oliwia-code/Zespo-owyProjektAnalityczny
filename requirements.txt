@@ -1,0 +1,8 @@
+# Srodowisko lokalne (VS Code / PyCharm): pip install -r requirements.txt
+requests
+pandas>=2.0
+numpy>=1.26
+scikit-learn>=1.4
+matplotlib
+wandb>=0.17
+# shap - potrzebny tylko do notebooks/XAI.py (uruchamiane w Colabie)

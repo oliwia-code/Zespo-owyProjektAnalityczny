@@ -7,5 +7,6 @@
 ### Narzędzia i organizacja
 * **Źródło danych:** [Datasport](https://wyniki.datasport.pl/results5969/show/advanced.html?dystans=1&s1=msc)
 * **Język programowania:** Python
-* **Środowisko:** PyCharm (Inżynieria danych / ETL), Google Colab (Analiza EDA / ML)
+* **Środowisko:** PyCharm / VS Code (Inżynieria danych / ETL, eksperymenty), Google Colab (Analiza EDA / ML)
+* **Tracking eksperymentów:** Weights & Biases, projekt `zpa-biegnij-warszawo` ([TODO: link]) - opis hipotez i wyników w `docs/eksperymenty.md`, uruchomienie: `python src/eksperymenty.py`
 * **Komunikacja w zespole:** Discord, Messenger

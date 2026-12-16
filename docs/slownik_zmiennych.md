@@ -44,7 +44,7 @@
 Nowe zmienne zostały dodane na podstawie wiedzy domenowej. Każda z nich opiera się wyłącznie na danych dostępnych po przekroczeniu przez biegacza maty na 5. kilometrze, co zapobiega wyciekowi danych (data leakage):
 * **`wiek_numeryczny`:** Obliczenie dokładnego wieku na podstawie roku urodzenia (`rokur`) jest znacznie precyzyjniejsze niż przypisywanie dolnej granicy z kategorii wiekowej (np. 'K30'). Pozwala to modelom ML lepiej uchwycić ciągły charakter wpływu wieku na wydolność biegacza.
 * **`czy_lokals`:** Biegacze lokalni omijają trudy podróży i noclegów wyjazdowych, co może pozytywnie wpływać na regenerację i ostateczny czas na mecie (wartość wyliczana na podstawie pola `miasto`).
-* **`estymacja_naiwna`:** Stanowi wewnętrzny punkt odniesienia w zbiorze. Algorytmom ML znacznie łatwiej jest uczyć się odchyleń od tempa idealnie równego (reszt) na podstawie wyniku z połowy dystansu (`czas1`) niż estymować końcowy czas na 10 km od zera.
+* **`estymacja_naiwna`:** Stanowi wewnętrzny punkt odniesienia w zbiorze. Algorytmom ML znacznie łatwiej jest uczyć się odchyleń od tempa idealnie równego (reszt) na podstawie wyniku z połowy dystansu (`czas1`) niż estymować końcowy czas na 10 km od zera. Założenie to zostało sprawdzone w eksperymencie E4 (`docs/eksperymenty.md`).
 * **`koszyk_startowy`:** Na dużych imprezach masowych strefy startowe przydzielane są według deklarowanego tempa. Opóźnienie przekroczenia linii startu jest silnym predyktorem ogólnego poziomu sportowego biegacza.
 
 **Pominięte zmienne:**
