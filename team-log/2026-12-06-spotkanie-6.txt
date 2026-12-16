@@ -1,0 +1,28 @@
+Data: 06.12
+Obecni:
+- Oliwia Sokołowska
+- Natalia Nowak
+(- Ania Czernik - nieobecna na zajęciach)
+
+Zadania: 
+Przed kolejnym spotkaniem (S7) każdy zespół powinien mieć co najmniej dwa eksperymenty zapisane w trackerze.
+Wpis do team logu (team-log/2026-12-06_spotkanie-6.md) musi zawierać:
+• Obecni członkowie zespołu
+• Aktualny status modelowania – co zostało wytrenowane, jakie wyniki
+• Hipotezy do przetestowania przed S7 (min. 2)
+• Wybrany tracker (MLflow / W&B) i link do projektu (jeśli W&B)
+• Podział zadań między spotkaniami
+INFORMACJA DO ZADANIA - ZE WZGLĘDU NA SPECYFIKĘ NASZEGO PROJEKTU PRZEPROWADZENIE EKSPERYMENTÓW W ZAKRESIE PODANYM NA ZAJĘCIACH
+
+1. Wymyślenie i przeprowadzenie eksperymentów (wstępnie - osoba odpowiedzialna: Ania)
+2. Dokończenie analizy XAI (osoba odpowiedzialna: Oliwia)
+3. Sprawdzenie i ewentualne poprawki organizacji projektu na podstawie peer review (osoba odpowiedzialna: Oliwia)
+
+Podsumowanie realizacji zadań: 
+1. 
+2. Dokończone, plik z analizą w docs
+3. 
+
+Logi: 
+- Podział zadań
+- Dokończenie analizy XAI
