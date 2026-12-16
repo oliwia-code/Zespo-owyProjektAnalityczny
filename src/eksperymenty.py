@@ -1,39 +1,3 @@
-"""
-Eksperymenty z modelowania (Spotkanie 6 -> Spotkanie 7).
-
-Hipotezy, warunki porównania, metryka i próg decyzji zostały zapisane PRZED
-uruchomieniem któregokolwiek wariantu (ochrona przed p-hackingiem – tak samo
-jak schemat walidacji w src/modeling.py). Opis "po ludzku": docs/eksperymenty.md
-
-1. Warunki (identyczne dla każdego wariantu):
-   - te same dane i ten sam podział 80/20 (random_state=42) – funkcja
-     wczytaj_i_podziel_dane() jest importowana z src/modeling.py, a nie kopiowana,
-   - ten sam preprocessing (stworz_preprocessor() z src/modeling.py),
-   - te same foldy walidacji krzyżowej (5-fold, shuffle, random_state=42),
-   - w każdym eksperymencie wariant B różni się od wariantu A dokładnie jedną rzeczą.
-
-2. Pomiar:
-   - główna metryka: MAE [sek] (ustalona w src/modeling.py przed modelowaniem),
-   - decyzję o hipotezie podejmujemy na podstawie 5-krotnej walidacji krzyżowej
-     na zbiorze TRENINGOWYM (średnia ± odchylenie z foldów),
-   - metryki na zbiorze testowym są zapisywane do raportu, ale NIE służą do
-     wybierania wariantu (zbiór testowy był już oglądany w raporcie midterm,
-     więc wybieranie na nim kolejnych wariantów zawyżałoby wyniki).
-
-3. Reguła decyzyjna (jedna dla wszystkich hipotez):
-   wariant B uznajemy za lepszy od A, jeżeli jednocześnie
-   - średnie MAE z walidacji krzyżowej spada o co najmniej 1%,
-   - B wygrywa z A w co najmniej 4 z 5 foldów.
-   Mniejsza różnica = szum losowania, hipoteza odrzucona.
-
-4. Tracking: Weights & Biases (uzasadnienie wyboru w docs/eksperymenty.md).
-   Każdy wariant to jeden run: parametry modelu, parametry preprocessingu,
-   metryki z walidacji (mean ± std), metryki testowe i opis wariantu.
-
-Uruchomienie (z głównego katalogu repozytorium):
-    python src/eksperymenty.py                        -> pełne uruchomienie z zapisem do W&B
-    WANDB_MODE=disabled python src/eksperymenty.py    -> próba na sucho, bez trackera
-"""
 
 from pathlib import Path
 import numpy as np

@@ -2,7 +2,7 @@
 
 Kod: `src/eksperymenty.py`
 Wyniki: `reports/eksperymenty/`
-Tracker (W&B): [TODO]
+Tracker (W&B): `https://forge.coreweave.com/wandb/ania_c-university-of-economics-in-katowice/zpa-biegnij-warszawo?nw=nwuserania_c`
 
 ## 1. W skrócie
 
