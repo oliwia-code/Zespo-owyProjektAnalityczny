@@ -45,8 +45,6 @@ Każda hipoteza ma postać: "wariant B obniży MAE względem A o co najmniej 1%"
 | `GB-pelne` | 88,77 ± 2,11 | 127,45 | 0,9656 | 93,32 | 155,78 |
 | `GB-pelne-cel-odchylenie` | **86,86 ± 1,82** | **125,63** | **0,9666** | **92,81** | 154,96 |
 
-Metryki testowe wariantów z midtermu zgadzają się co do setnej z raportem midterm, czyli eksperymenty liczą dokładnie te same modele.
-
 ## 5. Wnioski dla projektu
 
 * **E1:** sama płeć i kategoria wiekowa praktycznie nic nie dodają do czasu z 5 km (0,16 s, wynik zależny od foldu). Dla H2 projektu oznacza to: efekt demografii jest zbyt mały, żeby miał znaczenie praktyczne.
