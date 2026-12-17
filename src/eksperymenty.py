@@ -1,4 +1,3 @@
-
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -205,11 +204,6 @@ def zbuduj_model(wariant: dict):
 
 
 def wytrenuj_wariant(nazwa: str):
-    """
-    Pomocnicze dla części XAI: zwraca wariant wytrenowany na zbiorze treningowym
-    oraz ten sam podział danych, na którym liczone były eksperymenty.
-    Użycie: model, X_train, X_test, y_train, y_test = wytrenuj_wariant('GB-pelne')
-    """
     wariant = next(w for w in WARIANTY if w['nazwa'] == nazwa)
     X_train, X_test, y_train, y_test, _ = wczytaj_i_podziel_dane()
     model = zbuduj_model(wariant).fit(X_train, y_train)
